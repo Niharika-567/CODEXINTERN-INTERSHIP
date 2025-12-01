@@ -1,0 +1,14 @@
+Product,Category,Sales,Profit
+Laptop,Electronics,85000,12000
+Smartphone,Electronics,55000,10000
+TV,Electronics,45000,7000
+Sofa,Furniture,62000,9000
+Chair,Furniture,8000,1200
+Table,Furniture,18000,2500
+Pen,Stationery,30,5
+Notebook,Stationery,120,20
+Marker,Stationery,80,10
+Printer,Electronics,30000,6000
+Cup,Kitchen,150,25
+Mixer,Kitchen,3500,600
+Plate,Kitchen,100,15
